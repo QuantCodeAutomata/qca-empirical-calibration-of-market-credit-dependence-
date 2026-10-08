@@ -1,0 +1,24 @@
+{
+  "n": 100000,
+  "seed": 42,
+  "gaussian_stats": {
+    "mean": 79.5417,
+    "std": 8.5538,
+    "var95": 94.2381,
+    "es95": 102.1093
+  },
+  "clayton_stats": {
+    "mean": 79.5417,
+    "std": 9.3755,
+    "var95": 95.862,
+    "es95": 106.578
+  },
+  "validation": {
+    "leaf_preservation": true,
+    "permutation_bijective": true,
+    "tau_p1_gaussian": 0.5434,
+    "tau_p1_clayton": 0.5388,
+    "tau_p2_gaussian": 0.334,
+    "tau_p2_clayton": 0.3355
+  }
+}

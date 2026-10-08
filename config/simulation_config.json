@@ -1,0 +1,79 @@
+{
+  "simulation": {
+    "n": 100000,
+    "seed": 42,
+    "sort_kind": "mergesort"
+  },
+  "tree": {
+    "structure": {
+      "root": {"children": ["p1", "p2"]},
+      "p1": {"children": ["L1_MR", "L1_CR"]},
+      "p2": {"children": ["L2_MR", "L2_CR"]}
+    },
+    "leaves": ["L1_MR", "L1_CR", "L2_MR", "L2_CR"]
+  },
+  "leaf_marginals": {
+    "L1_MR": {"family": "lognormal", "mu": 3.5, "sigma": 0.10},
+    "L1_CR": {"family": "pareto_shifted", "b": 3.0, "scale": 3.0, "shift": 2.0},
+    "L2_MR": {"family": "lognormal", "mu": 3.5, "sigma": 0.10},
+    "L2_CR": {"family": "pareto_shifted", "b": 3.0, "scale": 3.0, "shift": 2.0}
+  },
+  "table3": {
+    "tau_p1": 0.5400,
+    "tau_p2": 0.3333,
+    "tau_root": 0.3333,
+    "rho_p1": 0.7501,
+    "rho_p2": 0.5000,
+    "rho_root": 0.5000,
+    "theta_p1": 2.3478,
+    "theta_p2": 1.0000,
+    "theta_root": 1.0000
+  },
+  "fred": {
+    "start_date": "2016-04-01",
+    "proxies": {
+      "BBB": "BAMLC0A4CBBB",
+      "IG":  "BAMLC0A0CM",
+      "HY":  "BAMLH0A0HYM2"
+    },
+    "market": "SP500",
+    "covid_n_obs": 50
+  },
+  "risk_metrics": {
+    "var_level": 0.95,
+    "es_level": 0.95,
+    "quantile_method": "higher"
+  },
+  "paper_table2": {
+    "BBB": {
+      "full": {"tau": 0.2848, "rho": 0.4327, "theta": 0.7966},
+      "covid": {"tau": 0.4035, "rho": 0.5922, "theta": 1.3527}
+    },
+    "IG": {
+      "full": {"tau": 0.2732, "rho": 0.4161, "theta": 0.7519},
+      "covid": {"tau": 0.3926, "rho": 0.5783, "theta": 1.2927}
+    },
+    "HY": {
+      "full": {"tau": 0.3741, "rho": 0.5544, "theta": 1.1954},
+      "covid": {"tau": 0.5166, "rho": 0.7252, "theta": 2.1369}
+    }
+  },
+  "paper_table4": {
+    "gaussian": {"mean": 36.2453, "std": 2.9314, "var95": 41.3056, "es95": 44.2413},
+    "mirrored_clayton": {"mean": 36.2525, "std": 3.2129, "var95": 42.0276, "es95": 45.9763}
+  },
+  "paper_table5": {
+    "BBB": {
+      "full":  {"gaussian": {"var95": 41.0407, "es95": 44.1091}, "mirrored_clayton": {"var95": 41.6532, "es95": 46.0990}},
+      "covid": {"gaussian": {"var95": 41.3350, "es95": 44.6173}, "mirrored_clayton": {"var95": 42.1060, "es95": 46.6626}}
+    },
+    "IG": {
+      "full":  {"gaussian": {"var95": 40.9427, "es95": 44.3582}, "mirrored_clayton": {"var95": 41.2999, "es95": 45.4799}},
+      "covid": {"gaussian": {"var95": 41.4503, "es95": 44.7726}, "mirrored_clayton": {"var95": 41.9913, "es95": 46.5444}}
+    },
+    "HY": {
+      "full":  {"gaussian": {"var95": 41.3466, "es95": 44.5190}, "mirrored_clayton": {"var95": 41.8431, "es95": 45.5463}},
+      "covid": {"gaussian": {"var95": 41.7954, "es95": 45.2575}, "mirrored_clayton": {"var95": 42.3191, "es95": 47.1069}}
+    }
+  }
+}

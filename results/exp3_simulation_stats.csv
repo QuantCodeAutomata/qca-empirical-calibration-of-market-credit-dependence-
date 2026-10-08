@@ -1,0 +1,3 @@
+copula_family,mean,std,var95,es95
+gaussian,79.5417,8.5536,94.2377,102.1088
+mirrored_clayton,79.5417,9.3753,95.8619,106.5774

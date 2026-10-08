@@ -1,0 +1,28 @@
+{
+  "n": 100000,
+  "seed": 42,
+  "gaussian": {
+    "copula_family": "gaussian",
+    "n": 100000,
+    "seed": 42,
+    "mean": 79.5417,
+    "std": 8.5536,
+    "var95": 94.2377,
+    "es95": 102.1088
+  },
+  "mirrored_clayton": {
+    "copula_family": "mirrored_clayton",
+    "n": 100000,
+    "seed": 42,
+    "mean": 79.5417,
+    "std": 9.3753,
+    "var95": 95.8619,
+    "es95": 106.5774
+  },
+  "qualitative_checks": {
+    "clayton_std_gt_gaussian": true,
+    "clayton_var95_gt_gaussian": true,
+    "clayton_es95_gt_gaussian": true,
+    "es_diff_gt_var_diff": true
+  }
+}

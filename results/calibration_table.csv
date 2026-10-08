@@ -1,0 +1,7 @@
+proxy,window,N,tau,rho_Gaussian,theta_Clayton,window_dates,window_type
+BBB,full,309,0.2461,0.377,0.6527,,
+BBB,covid,50,0.4419,0.6398,1.5839,2024-06-28 00:00:00 – 2024-09-09 00:00:00,stress-fallback
+IG,full,308,0.2208,0.34,0.5668,,
+IG,covid,50,0.4708,0.674,1.7794,2024-06-27 00:00:00 – 2024-09-06 00:00:00,stress-fallback
+HY,full,309,0.2994,0.4532,0.8549,,
+HY,covid,50,0.4316,0.6272,1.5185,2024-03-05 00:00:00 – 2024-05-14 00:00:00,stress-fallback

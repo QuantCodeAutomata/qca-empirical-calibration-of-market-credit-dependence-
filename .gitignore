@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+.env
+.venv
+env/
+venv/
+.idea/
+.vscode/
+*.DS_Store
+# Raw market-data dumps (exploratory only — not task deliverables)
+data/raw_*.csv
+data/raw_*.parquet
+data/raw_*.json
+.pytest_cache/
+.mypy_cache/
+*.log
